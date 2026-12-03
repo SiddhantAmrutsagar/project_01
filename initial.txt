@@ -1,2 +1,6 @@
 "This is my initial git assingment file." 
 This line was added directly through GitHub.
+"Soft reset demonstration line 1" 
+"Soft reset demonstration line 2" 
+"Change A for interactive staging" 
+"Change B for interactive staging" 
