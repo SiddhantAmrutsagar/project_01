@@ -5,3 +5,4 @@ This line was added directly through GitHub.
 "Change A for interactive staging" 
 "Change B for interactive staging" 
 "Modification from branch b1" 
+"Another change in initial file" 
