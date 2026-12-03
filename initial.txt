@@ -4,3 +4,4 @@ This line was added directly through GitHub.
 "Soft reset demonstration line 2" 
 "Change A for interactive staging" 
 "Change B for interactive staging" 
+"Modification from branch b1" 
