@@ -5,4 +5,9 @@ This line was added directly through GitHub.
 "Change A for interactive staging" 
 "Change B for interactive staging" 
 "Modification from branch b1" 
+<<<<<<< HEAD
 "Modified from branch b3" 
+=======
+"Another change in initial file" 
+>>>>>>> b3
+"COMMON CONFLICT LINE" 
