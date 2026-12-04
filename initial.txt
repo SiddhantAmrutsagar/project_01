@@ -10,4 +10,4 @@ This line was added directly through GitHub.
 =======
 "Another change in initial file" 
 >>>>>>> b3
-"Modified from branch b3" 
+"Modified from branch b2" 
