@@ -1,4 +1,4 @@
-"Modified initial line for stash demonstration." 
+Committed version after stash.
 This line was added directly through GitHub.
 "Soft reset demonstration line 1" 
 "Soft reset demonstration line 2" 
