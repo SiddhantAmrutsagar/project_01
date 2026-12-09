@@ -1,4 +1,4 @@
-Committed version after stash.
+Resolved version after stash conflict.
 This line was added directly through GitHub.
 "Soft reset demonstration line 1" 
 "Soft reset demonstration line 2" 
